@@ -1,0 +1,20 @@
+{
+  "name": "sorcery",
+  "package": "sorcery",
+  "version": "1.0.0",
+  "title": "مكتبة sorcery للغة APL",
+  "description": "مكتبة sorcery للغة APL. كلمات عربية للغة APL تلف حزمة sorcery.",
+  "entry": "sorcery_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sorcery"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sorcery"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sorcery"
+}
