@@ -1,3 +1,5 @@
+Last updated: 2026-12-20
+
 # مكتبة sorcery للغة APL
 
 مكتبة sorcery للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sorcery`.
